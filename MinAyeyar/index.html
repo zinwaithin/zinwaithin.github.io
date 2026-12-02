@@ -1,0 +1,663 @@
+
+<!DOCTYPE html>
+<html lang="my">
+
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+            content="width=device-width, initial-scale=1.0">
+
+        <meta name="description"
+            content="မင်းဧရာ - မြန်မာ့ရိုးရာအစားအစာနှင့် ခေတ်မီဧည့်ဝတ်ကျေပွန်မှု">
+
+        <title>မင်းဧရာ | MIN AYEYAR Restaurant</title>
+
+        <!-- Bootstrap 5 - Local CSS -->
+        <link rel="stylesheet"
+            href="assets/vendor/bootstrap/css/bootstrap.min.css">
+
+        <!-- Font Awesome - Local CSS -->
+        <link rel="stylesheet"
+            href="assets/vendor/fontawesome/css/all.min.css">
+
+        <!-- Custom CSS -->
+        <link rel="stylesheet"
+            href="assets/css/style.css">
+
+    </head>
+
+    <body>
+
+        <!-- =====================================
+         HEADER / NAVIGATION
+    ====================================== -->
+
+        <header class="site-header">
+
+            <nav class="navbar navbar-expand-lg navbar-dark">
+
+                <div class="container">
+
+                    <!-- Restaurant Brand -->
+                    <a class="navbar-brand brand-name" href="index.html">
+                        မင်းဧရာ
+                        <span class="brand-subtitle">MIN AYEYAR</span>
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="ဖွင့်ရန်">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Navigation Links -->
+                    <div class="collapse navbar-collapse"
+                        id="mainNavbar">
+
+                        <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                            <li class="nav-item">
+                                <a class="nav-link active"
+                                    aria-current="page"
+                                    href="index.html">
+                                    ပင်မစာမျက်နှာ
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">
+                                    ကျွန်ုပ်တို့အကြောင်း
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="menu.html">
+                                    အစားအသောက်များ
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="experience.html">
+                                    စားသောက်မှုအတွေ့အကြုံ
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="event.html">
+                                    သီးသန့်အခမ်းအနား
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="contact.html">
+                                    ဆက်သွယ်ရန်
+                                </a>
+                            </li>
+
+                            <li class="nav-item ms-lg-3">
+                                <a class="btn nav-reservation-btn"
+                                    href="reservation.html">
+                                    စားပွဲကြိုတင်မှာယူရန်
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+        </header>
+
+        <!-- =====================================
+         CINEMATIC HERO SECTION
+    ====================================== -->
+
+        <main>
+
+            <section class="hero" id="home">
+
+                <!-- Background Video -->
+                <video
+                    class="hero-video"
+                    autoplay
+                    muted
+                    loop
+                    playsinline
+                    preload="metadata"
+                    poster="assets/images/hero-poster.jpg"
+                    aria-hidden="true">
+                    <source
+                        src="assets/videos/hero.mp4"
+                        type="video/mp4">
+                </video>
+
+                <!-- Dark Gradient Overlay -->
+                <div class="hero-overlay"></div>
+
+                <!-- Hero Content -->
+                <div class="container hero-content">
+
+                    <div class="hero-text">
+
+                        <span class="hero-eyebrow">
+                            AUTHENTIC MYANMAR HERITAGE DINING
+                        </span>
+
+                        <h1>
+                            မြန်မာ့အရသာ၊<br>
+                            အစဉ်အလာရဲ့ ဂုဏ်သိက္ခာ
+                        </h1>
+
+                        <p class="hero-description">
+                            မြန်မာ့ရိုးရာအစားအစာများ၏
+                            ထူးခြားသောအရသာနှင့်
+                            နွေးထွေးသောဧည့်ဝတ်ကျေပွန်မှုကို
+                            မင်းဧရာတွင် ခံစားလိုက်ပါ။
+                        </p>
+
+                        <div class="hero-buttons">
+
+                            <a href="menu.html"
+                                class="btn btn-gold">
+                                အစားအသောက်ကြည့်ရန်
+                            </a>
+
+                            <a href="reservation.html"
+                                class="btn btn-reserve">
+                                စားပွဲကြိုတင်မှာယူရန်
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =====================================
+     WELCOME / OUR STORY
+====================================== -->
+
+            <section class="welcome-section" id="welcome">
+
+                <div class="story-layout">
+
+                    <!-- LEFT: RESTAURANT IMAGE -->
+                    <div class="story-image-wrapper">
+
+                        <img
+                            src="assets/images/restaurant-interior.png"
+                            alt="မင်းဧရာ စားသောက်ဆိုင်၏ အတွင်းပိုင်း"
+                            class="story-image"
+                            loading="lazy">
+
+                    </div>
+
+                    <!-- RIGHT: STORY CONTENT -->
+                    <div class="story-content">
+
+                        <span class="story-eyebrow">
+                            OUR STORY
+                        </span>
+
+                        <h2 class="story-title">
+                            မင်းဧရာမှ ကြိုဆိုပါသည်
+                        </h2>
+
+                        <div class="story-divider"></div>
+
+                        <p class="story-description">
+                            မြန်မာ့ရိုးရာအစားအစာများ၏
+                            အနှစ်သာရကို ထိန်းသိမ်းရင်း
+                            ခေတ်မီသော စားသောက်မှုအတွေ့အကြုံ
+                            တစ်ခုကို ဖန်တီးထားပါသည်။
+                        </p>
+
+                        <a href="about.html" class="story-button">
+                            ကျွန်ုပ်တို့အကြောင်း ပိုမိုသိရှိရန်
+
+                            <i class="fa-solid fa-arrow-right"
+                                aria-hidden="true"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =====================================
+     SECTION 3 - SIGNATURE DISHES
+====================================== -->
+
+            <section class="signature-section" id="signature">
+
+                <div class="container">
+
+                    <!-- Section Heading -->
+                    <div class="signature-heading text-center">
+
+                        <span class="signature-eyebrow">
+                            OUR SIGNATURE DISHES
+                        </span>
+
+                        <h2 class="signature-title">
+                            မင်းဧရာ၏ အထူးဟင်းလျာများ
+                        </h2>
+
+                    </div>
+
+                    <!-- Food Cards -->
+                    <div class="row g-4">
+
+                        <!-- Dish 1 -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="dish-card">
+                                <div class="dish-image-wrapper">
+                                    <img
+                                        src="assets/images/dish-goat-curry.png"
+                                        alt="ဆိတ်သားနှပ်"
+                                        class="dish-image">
+                                </div>
+                                <div class="dish-info">
+                                    <h3>ဆိတ်သားနှပ်</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dish 2 -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="dish-card">
+                                <div class="dish-image-wrapper">
+                                    <img
+                                        src="assets/images/dish-fish.png"
+                                        alt="ငါးသလောက်ပေါင်း"
+                                        class="dish-image">
+                                </div>
+                                <div class="dish-info">
+                                    <h3>ငါးသလောက်ပေါင်း</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dish 3 -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="dish-card">
+                                <div class="dish-image-wrapper">
+                                    <img
+                                        src="assets/images/dish-prawn.png"
+                                        alt="ပုစွန်ဆီပြန်"
+                                        class="dish-image">
+                                </div>
+                                <div class="dish-info">
+                                    <h3>ပုစွန်ဆီပြန်</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Dish 4 -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <div class="dish-card">
+                                <div class="dish-image-wrapper">
+                                    <img
+                                        src="assets/images/dish-chicken.png"
+                                        alt="ကြက်သားဆီပြန်"
+                                        class="dish-image">
+                                </div>
+                                <div class="dish-info">
+                                    <h3>ကြက်သားဆီပြန်</h3>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- View Full Menu -->
+                    <div class="text-center signature-footer">
+                        <a href="menu.html" class="signature-menu-btn">
+                            ဟင်းလျာအားလုံး ကြည့်ရှုရန်
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =====================================
+     SECTION 4 - DINING EXPERIENCE
+====================================== -->
+
+            <section class="experience-section" id="dining-experience">
+
+                <div class="experience-layout">
+
+                    <!-- LEFT: CONTENT -->
+                    <div class="experience-content">
+
+                        <span class="experience-eyebrow">
+                            DINING EXPERIENCE
+                        </span>
+
+                        <h2 class="experience-title">
+                            စားသောက်မှုတိုင်းမှာ
+                            အမှတ်တရဖြစ်စေဖို့
+                        </h2>
+
+                        <div class="experience-divider"></div>
+
+                        <p class="experience-description">
+                            မြန်မာ့ရိုးရာအငွေ့အသက်နှင့်
+                            ခေတ်မီသော စားသောက်မှုအတွေ့အကြုံကို
+                            ပေါင်းစပ်ထားသည့် မင်းဧရာတွင်
+                            နွေးထွေးသော ဧည့်ဝတ်ကျေပွန်မှုကို
+                            ခံစားလိုက်ပါ။
+                        </p>
+
+                        <div class="experience-features">
+
+                            <div class="experience-feature">
+                                <i class="fa-solid fa-spa"
+                                    aria-hidden="true"></i>
+                                <span>မြန်မာ့ရိုးရာ အငွေ့အသက်</span>
+                            </div>
+
+                            <div class="experience-feature">
+                                <i class="fa-solid fa-bell-concierge"
+                                    aria-hidden="true"></i>
+                                <span>နွေးထွေးသော ဝန်ဆောင်မှု</span>
+                            </div>
+
+                            <div class="experience-feature">
+                                <i class="fa-solid fa-gem"
+                                    aria-hidden="true"></i>
+                                <span>ခမ်းနားသော စားသောက်ခန်း</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT: RESTAURANT IMAGE -->
+                    <div class="experience-image-wrapper">
+
+                        <img
+                            src="assets/images/dining-experience.jpg"
+                            alt="မင်းဧရာ စားသောက်ဆိုင်၏ စားသောက်ခန်း"
+                            class="experience-image"
+                            loading="lazy">
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- =====================================
+     SECTION 5 - RESERVATION PREVIEW
+====================================== -->
+
+            <section class="reservation-cta-section"
+                id="book-table">
+
+                <div class="container">
+
+                    <div class="reservation-cta-content">
+
+                        <span class="reservation-eyebrow">
+                            RESERVE YOUR TABLE
+                        </span>
+
+                        <h2 class="reservation-title">
+                            စားပွဲကြိုတင်မှာယူပါ
+                        </h2>
+
+                        <p class="reservation-description">
+                            သင့်အတွက် အမှတ်တရဖြစ်စေမယ့်
+                            စားသောက်မှုကို ကြိုတင်စီစဉ်လိုက်ပါ။
+                        </p>
+
+                        <!-- Preview only, not a booking form -->
+                        <div class="booking-preview-box">
+
+                            <div class="booking-preview-fields">
+
+                                <!-- Date -->
+                                <div class="booking-preview-item">
+                                    <span>ရက်စွဲ</span>
+                                    <i
+                                        class="fa-regular fa-calendar-days"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                                <!-- Time -->
+                                <div class="booking-preview-item">
+                                    <span>အချိန်</span>
+                                    <i class="fa-regular fa-clock"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                                <!-- Guests -->
+                                <div class="booking-preview-item">
+                                    <span>လူဦးရေ</span>
+                                    <i class="fa-solid fa-users"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                            </div>
+
+                            <!-- Link to real reservation page -->
+                            <a href="reservation.html"
+                                class="booking-preview-button">
+
+                                စားပွဲကြိုတင်မှာယူရန်
+
+                                <i class="fa-solid fa-arrow-right"
+                                    aria-hidden="true"></i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- =====================================
+     FOOTER - MIN AYEYAR
+====================================== -->
+
+        <footer class="site-footer">
+
+            <div class="container">
+
+                <div class="footer-main">
+
+                    <!-- BRAND -->
+                    <div class="footer-column footer-brand-column">
+
+                        <div class="footer-brand-wrapper">
+
+                            <div class="footer-logo">
+                                <i class="fa-solid fa-landmark"
+                                    aria-hidden="true"></i>
+                            </div>
+
+                            <div class="footer-brand-info">
+
+                                <h3 class="footer-brand">
+                                    မင်းဧရာ
+                                </h3>
+
+                                <span class="footer-brand-en">
+                                    MIN AYEYAR RESTAURANT
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- LOCATION & CONTACT -->
+                    <div class="footer-column footer-contact">
+
+                        <div class="footer-info-item">
+
+                            <i class="fa-solid fa-location-dot"
+                                aria-hidden="true"></i>
+
+                            <span>
+                               ရွှေပြည်သာမြို့နယ်၊ရန်ကုန်မြို့။
+                                
+                            </span>
+
+                        </div>
+
+                        <div class="footer-info-item">
+
+                            <i class="fa-solid fa-phone"
+                                aria-hidden="true"></i>
+
+                            <span>
+                                09 123 456 789
+                            </span>
+
+                        </div>
+
+                        <div class="footer-info-item">
+
+                            <i class="fa-solid fa-envelope"
+                                aria-hidden="true"></i>
+
+                            <span>
+                                hello@minayeyar.example
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- OPENING HOURS -->
+                    <div class="footer-column footer-hours">
+
+                        <div class="footer-info-item">
+
+                            <i class="fa-regular fa-clock"
+                                aria-hidden="true"></i>
+
+                            <span>
+                              နံနက်(၁၀)နာရီ မှ ညနေ(၇)နာရီ
+                            </span>
+
+                        </div>
+
+                        <div class="footer-info-item">
+
+                            <i class="fa-solid fa-calendar-days"
+                                aria-hidden="true"></i>
+
+                            <span>
+                                နေ့စဉ်
+                                (10:00 AM – 7:00 PM)
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                    <!-- SOCIAL MEDIA -->
+                    <div class="footer-column footer-social">
+
+                        <h4 class="footer-social-title">
+                            ကျွန်ုပ်တို့နှင့် ချိတ်ဆက်ရန်
+                        </h4>
+
+                        <div class="footer-social-icons">
+
+                            <!-- Facebook -->
+                            <span class="social-icon"
+                                title="Facebook"
+                                aria-label="Facebook">
+
+                                <i class="fa-brands fa-facebook-f"
+                                    aria-hidden="true"></i>
+
+                            </span>
+
+                            <!-- Instagram -->
+                            <span class="social-icon"
+                                title="Instagram"
+                                aria-label="Instagram">
+
+                                <i class="fa-brands fa-instagram"
+                                    aria-hidden="true"></i>
+
+                            </span>
+
+                            <!-- YouTube -->
+                            <span class="social-icon"
+                                title="YouTube"
+                                aria-label="YouTube">
+
+                                <i class="fa-brands fa-youtube"
+                                    aria-hidden="true"></i>
+
+                            </span>
+
+                            <!-- TikTok -->
+                            <span class="social-icon"
+                                title="TikTok"
+                                aria-label="TikTok">
+
+                                <i class="fa-brands fa-tiktok"
+                                    aria-hidden="true"></i>
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- COPYRIGHT -->
+                <div class="footer-bottom">
+
+                    <p>
+                        &copy; 2026 MIN AYEYAR RESTAURANT.
+                        All rights reserved.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+        <!-- jQuery 4.0.0 -->
+        <script src="assets/vendor/jquery-4.0.0.min.js"></script>
+
+        <!-- Bootstrap 5 Bundle -->
+        <script
+            src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+        <!-- Custom JavaScript -->
+        <script src="assets/js/main.js"></script>
+
+    </body>
+</html>
