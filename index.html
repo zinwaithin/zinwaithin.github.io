@@ -1,701 +1,1004 @@
 <!DOCTYPE html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="Zin Wai Thin - Junior Web Developer. PHP, Laravel, MySQL and responsive frontend projects.">
+        <title>Zin Wai Thin | Junior Web Developer</title>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+        <link rel="stylesheet" href="fontawesome/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
 
-    <title>Zin Wai Thin | Junior Web Developer</title>
+    <body>
 
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="fontawesome/css/all.min.css">
-
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-
-    <!-- ================= START NAVBAR ================= -->
-<nav class="navbar navbar-expand-lg fixed-top">
-    <div class="container">
-
-        <!-- Name -->
-        <a class="navbar-brand" href="#">
-            Zin Wai Thin
-        </a>
-
-        <!-- Mobile Button -->
-        <button
-            class="navbar-toggler"
-            type="button"
-            data-bs-toggle="collapse"
-            data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar"
-            aria-expanded="false"
-            aria-label="Toggle navigation">
-
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-
-        <!-- Navigation -->
-        <div class="collapse navbar-collapse" id="mainNavbar">
-
-            <ul class="navbar-nav mx-auto">
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#home">Home</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#skills">Skills</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#projects">Projects</a>
-                </li>
-
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-
-            </ul>
-
-
-            <!-- Right Side -->
-            <div class="nav-actions">
-                <a href="#projects" class="talk-btn">
-                    View Projects
+        <!-- ================= NAVBAR ================= -->
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top"
+            aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="#home">
+                    Zin Wai Thin
                 </a>
-            </div>
-          
 
-        </div>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-    </div>
-</nav>
-    <!-- ================= END NAVBAR ================= -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#skills">Skills</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projects">Projects</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link"
+                                href="#experience">Experience</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
 
-    <!-- ================= START HERO ================= -->
-<section class="hero" id="home">
-    <div class="container">
-
-        <div class="row align-items-center g-5">
-
-            <!-- Profile -->
-            <div class="col-12 col-md-5 col-lg-5 text-center">
-
-                <img
-                    src="images/profile.png"
-                    alt="Zin Wai Thin"
-                    class="profile-img img-fluid"
-                >
-
-            </div>
-
-            <!-- Content -->
-            <div class="col-12 col-md-7 col-lg-7">
-
-                <div class="hero-content text-center text-md-start ps-lg-4">
-
-                    <p class="hello-text">
-                        Hello, I'm
-                    </p>
-
-                    <h1 class="hero-name">
-                        Zin Wai Thin
-                    </h1>
-
-                    <h2 class="hero-role">
-                        Junior Web Developer
-                    </h2>
-
-                    <p class="hero-description">
-                        I enjoy building clean, responsive and user-friendly
-                        web experiences. I love turning simple ideas into
-                        meaningful websites.
-                    </p>
-
-
-                    <div
-                        class="d-flex flex-wrap gap-3
-                               justify-content-center
-                               justify-content-md-start">
-
-                        <a href="#" class="hero-btn primary-btn">
-                            <i class="fa-solid fa-download"></i>
+                    <div class="nav-actions">
+                        <a class="talk-btn"
+                            href="https://drive.google.com/uc?export=download&id=1DHov6I5yh8pVEXeowSZkJI66h3n-KwuI"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fa-solid fa-download"
+                                aria-hidden="true"></i>
                             Download CV
                         </a>
+                    </div>
 
-                        <a
-                            href="mailto:yourmail@gmail.com"
-                            class="hero-btn outline-btn">
+                </div>
+            </div>
+        </nav>
 
-                            <i class="fa-regular fa-envelope"></i>
+        <main>
+
+            <!-- ================= HERO ================= -->
+            <section class="hero" id="home"
+                aria-labelledby="hero-title">
+                <div class="container">
+                    <div class="row align-items-center g-5">
+
+                        <div class="col-12 col-md-5 text-center">
+                            <img src="images/profile.jpg"
+                                alt="Portrait of Zin Wai Thin"
+                                class="profile-img img-fluid"
+                                width="370"
+                                height="430">
+                        </div>
+
+                        <div class="col-12 col-md-7">
+                            <div
+                                class="hero-content text-center text-md-start ps-lg-4">
+
+                                <p class="hello-text">Hello, I'm</p>
+
+                                <h1 class="hero-name" id="hero-title">
+                                    Zin Wai Thin
+                                </h1>
+
+                                <h2 class="hero-role">
+                                    Junior Web Developer
+                                </h2>
+
+                                <p class="hero-description">
+                                    I build responsive websites and web
+                                    applications with a focus on clean design,
+                                    functionality, and user experience. I'm
+                                    eager to contribute my skills and grow
+                                    within a professional development team.
+                                </p>
+
+                                <div class="d-flex flex-wrap gap-3
+                                justify-content-center
+                                justify-content-md-start">
+
+                                    <a class="hero-btn primary-btn"
+                                        href="#projects">
+                                        <i class="fa-solid fa-code"
+                                            aria-hidden="true"></i>
+                                        View Projects
+                                    </a>
+
+                                    <a class="hero-btn outline-btn"
+                                        href="https://drive.google.com/uc?export=download&id=1DHov6I5yh8pVEXeowSZkJI66h3n-KwuI"
+                                        target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="fa-solid fa-download"
+                                            aria-hidden="true"></i>
+                                        Download CV
+                                    </a>
+
+                                </div>
+
+                                <div class="social-links
+                                justify-content-center
+                                justify-content-md-start"
+                                    aria-label="Social profiles">
+
+                                    <a href="https://github.com/zinwaithin"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        title="GitHub"
+                                        aria-label="GitHub profile">
+                                        <i class="fa-brands fa-github"
+                                            aria-hidden="true"></i>
+                                    </a>
+
+                                    <a
+                                        href="https://www.linkedin.com/in/zin-wai-thin-4ba5613b8"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        title="LinkedIn"
+                                        aria-label="LinkedIn profile">
+                                        <i class="fa-brands fa-linkedin-in"
+                                            aria-hidden="true"></i>
+                                    </a>
+
+                                    <a href="mailto:zinwaithin06@gmail.com"
+                                        title="Email"
+                                        aria-label="Send an email">
+                                        <i class="fa-regular fa-envelope"
+                                            aria-hidden="true"></i>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= ABOUT ================= -->
+            <section class="about-section" id="about"
+                aria-labelledby="about-title">
+                <div class="container">
+                    <div class="row align-items-start g-5">
+
+                        <div class="col-12 col-lg-7">
+                            <h2 class="section-title section-title-left"
+                                id="about-title">
+                                About Me
+                            </h2>
+
+                            <p class="about-text">
+                                I'm Zin Wai Thin, a junior web developer with a
+                                foundation in frontend and backend development.
+                                I enjoy creating clean, responsive websites and
+                                building practical web applications. I am eager
+                                to learn new technologies and continuously
+                                improve my technical skills.
+                            </p>
+
+                            <p class="about-text mt-3">
+                                Through my previous work experience in data
+                                entry, I developed strong communication, time
+                                management, problem-solving, and
+                                attention-to-detail skills. I am familiar with
+                                WordPress CMS and enjoy working collaboratively.
+                                I look forward to applying my skills,
+                                contributing to meaningful projects, and growing
+                                within a professional development team.
+                            </p>
+                        </div>
+
+                        <div class="col-12 col-lg-5">
+                            <div class="basic-info">
+
+                                <h3 class="basic-info-title">
+                                    Quick Information
+                                </h3>
+
+                                <!-- Location -->
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fa-solid fa-location-dot"
+                                            aria-hidden="true"></i>
+                                        LOCATION
+                                    </span>
+                                    <span class="info-value">
+                                        Hlaing Township, Yangon
+                                    </span>
+                                </div>
+
+                                <!-- Education -->
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fa-solid fa-graduation-cap"
+                                            aria-hidden="true"></i>
+                                        EDUCATION
+                                    </span>
+                                    <span class="info-value">
+                                        Pyay University · Second Year (Distance)
+                                    </span>
+                                </div>
+
+                                <!-- Experience -->
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fa-solid fa-briefcase"
+                                            aria-hidden="true"></i>
+                                        EXPERIENCE
+                                    </span>
+                                    <span class="info-value">
+                                        6+ Months in Data Entry
+                                    </span>
+                                </div>
+
+                                <!-- Date of Birth -->
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fa-solid fa-calendar-days"
+                                            aria-hidden="true"></i>
+                                        DATE OF BIRTH
+                                    </span>
+                                    <span class="info-value">
+                                        17 January 2006
+                                    </span>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= SKILLS ================= -->
+            <section class="skills-section" id="skills"
+                aria-labelledby="skills-title">
+
+                <div class="container">
+
+                    <!-- Section Heading -->
+                    <div class="section-heading text-center">
+                        <h2 class="section-title" id="skills-title">
+                            Technical Skills
+                        </h2>
+
+                        <p class="section-subtitle">
+                            Technologies and concepts I use in my learning
+                            and projects.
+                        </p>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <!-- ========== FRONTEND DEVELOPMENT ========== -->
+                        <div class="col-12 col-md-6">
+
+                            <div class="skills-category-card h-100">
+
+                                <div class="skills-category-header">
+                                    <div class="skills-category-icon">
+                                        <i class="fa-solid fa-code"
+                                            aria-hidden="true"></i>
+                                    </div>
+
+                                    <h3>Frontend Development</h3>
+
+                                    <p>
+                                        Building responsive and user-friendly
+                                        website interfaces.
+                                    </p>
+                                </div>
+
+                                <div class="skills-list">
+
+                                    <!-- HTML5 -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>HTML</span>
+                                    </div>
+
+                                    <!-- CSS3 -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>CSS</span>
+                                    </div>
+
+                                    <!-- Bootstrap -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>Bootstrap</span>
+                                    </div>
+
+                                    <!-- JavaScript -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>JavaScript</span>
+                                    </div>
+
+                                    <!-- jQuery -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>jQuery</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- ========== BACKEND & TOOLS ========== -->
+                        <div class="col-12 col-md-6">
+
+                            <div class="skills-category-card h-100">
+
+                                <div class="skills-category-header">
+                                    <div class="skills-category-icon">
+                                        <i class="fa-solid fa-laptop-code"
+                                            aria-hidden="true"></i>
+                                    </div>
+
+                                    <h3>Backend &amp; Tools</h3>
+
+                                    <p>
+                                        Working with server-side development,
+                                        databases, and development tools.
+                                    </p>
+                                </div>
+
+                                <div class="skills-list">
+
+                                    <!-- PHP -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>PHP</span>
+                                    </div>
+
+                                    <!-- Laravel -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>Laravel</span>
+                                    </div>
+
+                                    <!-- MySQL -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>MySQL</span>
+                                    </div>
+
+                                    <!-- OOP -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>Object-Oriented Programming
+                                            (OOP)</span>
+                                    </div>
+
+                                    <!-- Git & GitHub -->
+                                    <div class="skills-list-item">
+                                        <i class="fa-solid fa-heart skill-heart"
+                                            aria-hidden="true"></i>
+                                        <span>Git &amp; GitHub</span>
+                                    </div>
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- ================= END SKILLS ================= -->
+
+            <!-- ================= PROJECTS ================= -->
+            <section class="projects-section" id="projects"
+                aria-labelledby="projects-title">
+
+                <div class="container">
+
+                    <div class="section-heading text-center">
+                        <h2 class="section-title" id="projects-title">
+                            Selected Projects
+                        </h2>
+
+                        <p class="section-subtitle">
+                            Selected projects showcasing my web development
+                            skills.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+
+                        <!-- PROJECT: LAVRO -->
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="project-card h-100">
+
+                                <div class="project-image">
+                                    <img
+                                        src="images/projects/lavro.png"
+                                        alt="LAVRO Business Website Screenshot"
+                                        loading="lazy">
+                                </div>
+
+                                <div class="project-content">
+
+                                    <span class="project-type">
+                                        Client Project · Team Contribution
+                                    </span>
+
+                                    <h3>
+                                        LAVRO — Business Website
+                                    </h3>
+
+                                    <p>
+                                        Contributed to the frontend development
+                                        of
+                                        a responsive business website for a 360°
+                                        virtual tour and spatial media service
+                                        in Laos.
+                                        Worked on HTML structure, CSS styling,
+                                        Bootstrap layouts, and JavaScript
+                                        functionality.
+                                    </p>
+
+                                    <div
+                                        class="project-tech d-flex flex-wrap gap-2"
+                                        aria-label="Technologies used">
+                                        <span>HTML5</span>
+                                        <span>CSS3</span>
+                                        <span>Bootstrap</span>
+                                        <span>JavaScript</span>
+                                    </div>
+
+                                    <div
+                                        class="project-links d-flex flex-wrap gap-4 mt-4">
+
+                                        <a href="https://lavro.la/"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i
+                                                class="fa-solid fa-arrow-up-right-from-square"></i>
+                                            Live Website
+                                        </a>
+
+                                        <span class="project-private-code">
+                                            <i class="fa-solid fa-lock"
+                                                aria-hidden="true"></i>
+                                            Private Code
+                                        </span>
+
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- PROJECT 01: MIN AYEYAR -->
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="project-card h-100">
+
+                                <div class="project-image">
+                                    <img
+                                        src="images/projects/min-ayeyar.png"
+                                        alt="Min Ayeyar Restaurant Website Screenshot"
+                                        loading="lazy">
+                                </div>
+
+                                <div class="project-content">
+
+                                    <h3>
+                                        Min Ayeyar — Restaurant Web Application
+                                    </h3>
+
+                                    <p>
+                                        A Laravel-powered restaurant website
+                                        featuring
+                                        a database-driven menu, menu management
+                                        with
+                                        CRUD functionality, and online table
+                                        reservation
+                                        and event booking forms.
+                                    </p>
+
+                                    <div
+                                        class="project-tech d-flex flex-wrap gap-2"
+                                        aria-label="Technologies used">
+                                        <span>PHP</span>
+                                        <span>Laravel 12</span>
+                                        <span>MySQL</span>
+                                        <span>Bootstrap 5</span>
+                                        <span>JavaScript</span>
+                                    </div>
+
+                                    <div
+                                        class="project-links d-flex flex-wrap gap-4 mt-4">
+
+                                        <a
+                                            href="https://minayeyar-production.up.railway.app/"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i
+                                                class="fa-solid fa-arrow-up-right-from-square"></i>
+                                            Live Demo
+                                        </a>
+
+                                        <a
+                                            href="https://github.com/zinwaithin/minayeyar"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i class="fa-brands fa-github"></i>
+                                            View Code
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- PROJECT 02: NEXLAP -->
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="project-card h-100">
+
+                                <div class="project-image">
+                                    <img
+                                        src="images/projects/nexlap.png"
+                                        alt="NexLap E-Commerce Website Screenshot"
+                                        loading="lazy">
+                                </div>
+
+                                <div class="project-content">
+
+                                    <h3>
+                                        NexLap — E-Commerce Frontend
+                                    </h3>
+
+                                    <p>
+                                        A responsive, multi-page e-commerce
+                                        frontend
+                                        built with Bootstrap. Includes layouts
+                                        for
+                                        product listings, product details, cart,
+                                        checkout, and wishlist pages.
+                                    </p>
+
+                                    <div
+                                        class="project-tech d-flex flex-wrap gap-2"
+                                        aria-label="Technologies used">
+                                        <span>HTML5</span>
+                                        <span>CSS3</span>
+                                        <span>Bootstrap</span>
+                                        <span>JavaScript</span>
+                                        <span>jQuery</span>
+                                    </div>
+
+                                    <div
+                                        class="project-links d-flex flex-wrap gap-4 mt-4">
+
+                                        <a
+                                            href="https://zinwaithin.github.io/NexLap/"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i
+                                                class="fa-solid fa-arrow-up-right-from-square"></i>
+                                            Live Demo
+                                        </a>
+
+                                        <a
+                                            href="https://github.com/zinwaithin/NexLap"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i class="fa-brands fa-github"></i>
+                                            View Code
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- PROJECT 03: PHOTOGRAPHER -->
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="project-card h-100">
+
+                                <div class="project-image">
+                                    <img
+                                        src="images/projects/photographer.png"
+                                        alt="Photographer Portfolio Website Screenshot"
+                                        loading="lazy">
+                                </div>
+
+                                <div class="project-content">
+
+                                    <h3>
+                                        Photographer — Portfolio Website
+                                    </h3>
+
+                                    <p>
+                                        A photography-themed frontend website
+                                        project
+                                        created to practice website structure,
+                                        page styling, and visual presentation.
+                                    </p>
+
+                                    <div
+                                        class="project-tech d-flex flex-wrap gap-2"
+                                        aria-label="Technologies used">
+                                        <span>HTML5</span>
+                                        <span>CSS3</span>
+                                        <span>Bootstrap</span>
+                                    </div>
+
+                                    <div
+                                        class="project-links d-flex flex-wrap gap-4 mt-4">
+
+                                        <a
+                                            href="https://zinwaithin.github.io/Photographer/"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i
+                                                class="fa-solid fa-arrow-up-right-from-square"></i>
+                                            Live Demo
+                                        </a>
+
+                                        <a
+                                            href="https://github.com/zinwaithin/Photographer"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i class="fa-brands fa-github"></i>
+                                            View Code
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                        <!-- PROJECT 04: COFFEE SHOP -->
+                        <div class="col-12 col-md-6 col-xl-4">
+                            <article class="project-card h-100">
+
+                                <div class="project-image">
+                                    <img
+                                        src="images/projects/coffee-shop.png"
+                                        alt="Coffee Shop Website Screenshot"
+                                        loading="lazy">
+                                </div>
+
+                                <div class="project-content">
+
+                                    <h3>
+                                        Coffee Shop — Frontend Website
+                                    </h3>
+
+                                    <p>
+                                        A coffee shop-themed website project
+                                        focused
+                                        on frontend page design, content
+                                        presentation,
+                                        and layout development.
+                                    </p>
+
+                                    <div
+                                        class="project-tech d-flex flex-wrap gap-2"
+                                        aria-label="Technologies used">
+                                        <span>HTML5</span>
+                                        <span>CSS3</span>
+                                    </div>
+
+                                    <div
+                                        class="project-links d-flex flex-wrap gap-4 mt-4">
+
+                                        <a
+                                            href="https://zinwaithin.github.io/CoffeeShop/"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i
+                                                class="fa-solid fa-arrow-up-right-from-square"></i>
+                                            Live Demo
+                                        </a>
+
+                                        <a
+                                            href="https://github.com/zinwaithin/CoffeeShop"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <i class="fa-brands fa-github"></i>
+                                            View Code
+                                        </a>
+
+                                    </div>
+                                </div>
+                            </article>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- ================= END PROJECTS ================= -->
+
+            <!-- ================= EXPERIENCE ================= -->
+            <section class="experience-section" id="experience"
+                aria-labelledby="experience-title">
+                <div class="container">
+
+                    <div class="section-heading text-center">
+                        <h2 class="section-title" id="experience-title">
+                            Experience &amp; Training
+                        </h2>
+                    </div>
+
+                    <div class="row g-4">
+
+                        <!-- Work Experience -->
+                        <div class="col-12 col-lg-6">
+                            <div class="detail-card h-100">
+                                <p class="detail-eyebrow">
+                                    WORK EXPERIENCE
+                                </p>
+
+                                <h3>Data Entry — Visible One HK</h3>
+
+                                <p class="detail-meta">
+                                    Hong Kong · 23 Apr 2026 – 31 Oct 2026
+                                </p>
+
+                                <p>
+                                    Performed data entry and content updates
+                                    using WordPress CMS, ensuring accuracy and
+                                    attention to detail. Managed assigned tasks
+                                    within deadlines, communicated effectively
+                                    with team members, and developed time
+                                    management, problem-solving, and teamwork
+                                    skills in a professional working
+                                    environment.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Certifications -->
+                        <div class="col-12 col-lg-6">
+                            <div class="detail-card h-100">
+                                <p class="detail-eyebrow">
+                                    CERTIFICATIONS
+                                </p>
+
+                                <h3>Development Training</h3>
+
+                                <ul class="training-list">
+
+                                    <li>
+                                        <a
+                                            href="https://drive.google.com/file/d/1sSzLUwGYp45qNznOnBXwEqkmV_bmsiNn/view?usp=drive_link"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <strong>Start Web Development with
+                                                PHP</strong>
+                                        </a>
+                                        <span>HEIN LEARN · Nov 2026</span>
+                                    </li>
+
+                                    <li>
+                                        <a
+                                            href="https://drive.google.com/file/d/1nF8fSrOUYhymheH24gmSU2giUAQR4ldO/view?usp=drive_link"
+                                            target="_blank"
+                                            rel="noopener noreferrer">
+                                            <strong>Web Design
+                                                Foundation</strong>
+                                        </a>
+                                        <span>HEIN LEARN · Mar 2026</span>
+                                    </li>
+
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= LANGUAGES ================= -->
+            <section class="languages-section" id="languages"
+                aria-labelledby="languages-title">
+
+                <div class="container">
+
+                    <div class="section-heading text-center">
+                        <h2 class="section-title" id="languages-title">
+                            Languages
+                        </h2>
+
+                        <p class="section-subtitle">
+                            Languages I use for communication and learning.
+                        </p>
+                    </div>
+
+                    <div class="row g-4 justify-content-center">
+
+                        <!-- Burmese -->
+                        <div class="col-12 col-md-4">
+                            <div class="language-card h-100">
+
+                                <div class="language-icon">
+                                    <i class="fa-solid fa-language"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                                <h3>Burmese</h3>
+
+                                <span class="language-level">
+                                    Native
+                                </span>
+
+                            </div>
+                        </div>
+
+                        <!-- English -->
+                        <div class="col-12 col-md-4">
+                            <div class="language-card h-100">
+
+                                <div class="language-icon">
+                                    <i class="fa-solid fa-comments"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                                <h3>English</h3>
+
+                                <span class="language-level">
+                                    Pre-Intermediate
+                                </span>
+
+                            </div>
+                        </div>
+
+                        <!-- Mandarin Chinese -->
+                        <div class="col-12 col-md-4">
+                            <div class="language-card h-100">
+
+                                <div class="language-icon">
+                                    <i class="fa-solid fa-globe"
+                                        aria-hidden="true"></i>
+                                </div>
+
+                                <h3>Chinese (Mandarin)</h3>
+
+                                <span class="language-level">
+                                    Basic
+                                </span>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <!-- ================= END LANGUAGES ================= -->
+
+            <!-- ================= CONTACT ================= -->
+            <section class="contact-section" id="contact"
+                aria-labelledby="contact-title">
+                <div class="container">
+
+                    <div class="section-heading text-center">
+                        <h2 class="section-title" id="contact-title">
                             Contact Me
-                        </a>
+                        </h2>
 
+                        <p class="section-subtitle">
+                            Interested in working together?
+                            Feel free to get in touch.
+                        </p>
                     </div>
 
+                    <div class="row g-3 justify-content-center">
 
-                    <div
-                        class="social-links
-                               justify-content-center
-                               justify-content-md-start">
+                        <!-- Email -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <a class="contact-link"
+                                href="mailto:zinwaithin06@gmail.com">
 
-                        <a href="#" title="LinkedIn">
-                            <i class="fa-brands fa-linkedin-in"></i>
-                        </a>
+                                <span class="contact-icon">
+                                    <i class="fa-regular fa-envelope"
+                                        aria-hidden="true"></i>
+                                </span>
 
-                        <a href="#" title="Telegram">
-                            <i class="fa-brands fa-telegram"></i>
-                        </a>
+                                <span class="contact-text">
+                                    <span>Email</span>
+                                    <strong>zinwaithin06@gmail.com</strong>
+                                </span>
+                            </a>
+                        </div>
 
-                        <a href="tel:+959000000000" title="Call">
-                            <i class="fa-solid fa-phone"></i>
-                        </a>
+                        <!-- Phone -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <a class="contact-link"
+                                href="tel:+959951361564">
+
+                                <span class="contact-icon">
+                                    <i class="fa-solid fa-phone"
+                                        aria-hidden="true"></i>
+                                </span>
+
+                                <span class="contact-text">
+                                    <span>Phone</span>
+                                    <strong>+959 951361564</strong>
+                                </span>
+                            </a>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <a class="contact-link"
+                                href="https://github.com/zinwaithin"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                <span class="contact-icon">
+                                    <i class="fa-brands fa-github"
+                                        aria-hidden="true"></i>
+                                </span>
+
+                                <span class="contact-text">
+                                    <span>GitHub</span>
+                                    <strong>github.com/zinwaithin</strong>
+                                </span>
+                            </a>
+                        </div>
+
+                        <!-- LinkedIn -->
+                        <div class="col-12 col-sm-6 col-lg-3">
+                            <a class="contact-link"
+                                href="https://www.linkedin.com/in/zin-wai-thin-4ba5613b8"
+                                target="_blank"
+                                rel="noopener noreferrer">
+
+                                <span class="contact-icon">
+                                    <i class="fa-brands fa-linkedin-in"
+                                        aria-hidden="true"></i>
+                                </span>
+
+                                <span class="contact-text">
+                                    <span>LinkedIn</span>
+                                    <strong>View Profile</strong>
+                                </span>
+                            </a>
+                        </div>
 
                     </div>
-
                 </div>
+            </section>
 
-            </div>
+        </main>
 
-        </div>
-
-    </div>
-</section>
-    <!-- ================= END HERO ================= -->
-      
-<!-- ================= START ABOUT ================= -->
-<section class="about-section" id="about">
-    <div class="container">
-
-        <div class="row align-items-start g-5">
-
-            <!-- About Me -->
-            <div class="col-12 col-lg-7">
-
-                <h2 class="section-title">
-                    About Me
-                </h2>
-
-                <p class="about-text">
-                    I'm Zin Wai Thin, a junior web developer who enjoys combining
-                    design and technology to turn ideas into functional web experiences.
-                    As I learned more about how frontend, backend and databases work
-                    together, I became increasingly interested in full-stack web development.
+        <!-- ================= FOOTER ================= -->
+        <footer class="footer">
+            <div class="container text-center">
+                <p>
+                    © <span id="current-year">2026</span>
+                    Zin Wai Thin. All rights reserved.
                 </p>
-
-                <p class="about-text mt-3">
-                    I enjoy creating clean interfaces, working with databases and
-                    building useful features. I'm currently improving my PHP and Laravel
-                    skills while continuing to learn JavaScript, responsive web development
-                    and database technologies. I enjoy solving problems, learning new things
-                    and improving my skills through every project I build.
-                </p>
-
             </div>
+        </footer>
 
+        <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
 
-            <!-- Basic Information -->
-            <div class="col-12 col-lg-4 ms-auto">
-
-                <div class="basic-info">
-
-                    <h3 class="basic-info-title">
-                        Basic Information
-                    </h3>
-
-                    <div class="info-item">
-                        <span class="info-label">AGE:</span>
-                        <span class="info-value">20 Years</span>
-                    </div>
-
-                    <div class="info-item">
-                        <span class="info-label">LOCATION:</span>
-                        <span class="info-value">Pyay, Myanmar</span>
-                    </div>
-
-                    <div class="info-item">
-                        <span class="info-label">EDUCATION:</span>
-                        <span class="info-value">First Year Student</span>
-                    </div>
-
-                    <div class="info-item">
-                        <span class="info-label">ETHNICITY:</span>
-                        <span class="info-value">Bamar</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-</section>
-<!-- ================= END ABOUT ================= -->
-
-<!-- ================= START SKILLS ================= -->
-
-<section class="skills-section" id="skills">
-    <div class="container">
-
-        <!-- Section Title -->
-        <div class="skills-header text-center">
-            <h2 class="section-title">My Skills</h2>
-        </div>
-
-
-        <!-- Skills -->
-        <div class="row g-3 justify-content-center">
-
-            <!-- PHP -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/php.svg"
-                        alt="PHP Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>PHP</span>
-
-                </div>
-            </div>
-
-
-            <!-- Laravel -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/laravel.svg"
-                        alt="Laravel Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>Laravel</span>
-
-                </div>
-            </div>
-
-
-            <!-- Bootstrap -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/bootstrap.svg"
-                        alt="Bootstrap Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>Bootstrap</span>
-
-                </div>
-            </div>
-
-
-            <!-- MySQL -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/mysql.svg"
-                        alt="MySQL Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>MySQL</span>
-
-                </div>
-            </div>
-
-
-            <!-- Git -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/git.svg"
-                        alt="Git Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>Git</span>
-
-                </div>
-            </div>
-
-
-            <!-- HTML -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/html.svg"
-                        alt="HTML Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>HTML</span>
-
-                </div>
-            </div>
-
-
-            <!-- CSS -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/css.svg"
-                        alt="CSS Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>CSS</span>
-
-                </div>
-            </div>
-
-
-            <!-- JavaScript -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/javascript.svg"
-                        alt="JavaScript Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>JavaScript</span>
-
-                </div>
-            </div>
-
-
-            <!-- jQuery -->
-            <div class="col-6 col-md-4 col-lg-4">
-                <div class="skill-item">
-
-                    <img
-                        src="images/skills/jquery.svg"
-                        alt="jQuery Logo"
-                        class="skill-logo"
-                    >
-
-                    <span>jQuery</span>
-
-                </div>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-<!-- ================= END SKILLS ================= -->
-
-<!-- ================= START PROJECTS ================= -->
-<section class="projects-section" id="projects">
-    <div class="container">
-
-        <!-- Section Title -->
-        <div class="text-center">
-            <h2 class="section-title">My Projects</h2>
-        </div>
-
-
-        <div class="row g-4">
-
-            <div class="text-end mt-5">
-
-                <a href="projects.html" class="view-projects-btn">
-                    View All Projects
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-
-            </div>
-
-            <!-- Project 1 -->
-            <div class="col-12 col-md-6 col-lg-4">
-
-                <div class="project-card h-100">
-
-                    <img
-                        src="images/projects/project1.jpg"
-                        alt="Project 1"
-                        class="project-img"
-                    >
-
-                    <div class="project-content">
-
-                        <h3>Project Name</h3>
-
-                        <p>
-                            A short description about this project and
-                            what it was built for.
-                        </p>
-
-
-                        <!-- Technologies -->
-                        <div class="project-tech d-flex flex-wrap gap-2">
-
-                            <span>PHP</span>
-                            <span>MySQL</span>
-                            <span>Bootstrap</span>
-
-                        </div>
-
-
-                        <!-- Links -->
-                        <div class="project-links d-flex gap-4 mt-4">
-
-                            <a href="#" target="_blank">
-                                <i class="fa-brands fa-github"></i>
-                                View Code
-                            </a>
-
-                            <a href="#" target="_blank">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                Live Demo
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Project 2 -->
-            <div class="col-12 col-md-6 col-lg-4">
-
-                <div class="project-card h-100">
-
-                    <img
-                        src="images/projects/project2.jpg"
-                        alt="Project 2"
-                        class="project-img"
-                    >
-
-                    <div class="project-content">
-
-                        <h3>Project Name</h3>
-
-                        <p>
-                            A short description about this project and
-                            what it was built for.
-                        </p>
-
-
-                        <div class="project-tech d-flex flex-wrap gap-2">
-
-                            <span>Laravel</span>
-                            <span>MySQL</span>
-                            <span>Bootstrap</span>
-
-                        </div>
-
-
-                        <div class="project-links d-flex gap-4 mt-4">
-
-                            <a href="#" target="_blank">
-                                <i class="fa-brands fa-github"></i>
-                                View Code
-                            </a>
-
-                            <a href="#" target="_blank">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                Live Demo
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-
-            <!-- Project 3 -->
-            <div class="col-12 col-md-6 col-lg-4">
-
-                <div class="project-card h-100">
-
-                    <img
-                        src="images/projects/project3.jpg"
-                        alt="Project 3"
-                        class="project-img"
-                    >
-
-                    <div class="project-content">
-
-                        <h3>Project Name</h3>
-
-                        <p>
-                            A short description about this project and
-                            what it was built for.
-                        </p>
-
-
-                        <div class="project-tech d-flex flex-wrap gap-2">
-
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-
-                        </div>
-
-
-                        <div class="project-links d-flex gap-4 mt-4">
-
-                            <a href="#" target="_blank">
-                                <i class="fa-brands fa-github"></i>
-                                View Code
-                            </a>
-
-                            <a href="#" target="_blank">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                                Live Demo
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-</section>
-<!-- ================= END PROJECTS ================= -->
-
-<!-- ================= START CONTACT ================= -->
-<section class="contact-section" id="contact">
-    <div class="container">
-
-        <div class="text-center mb-5">
-            <h2 class="section-title">Contact Me</h2>
-
-            <p class="contact-subtitle">
-                Feel free to reach out through any of the platforms below.
-            </p>
-        </div>
-
-
-        <div class="row g-4 justify-content-center">
-
-            <!-- Email -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <a href="mailto:yourmail@gmail.com" class="contact-link">
-
-                    <div class="contact-icon">
-                        <i class="fa-regular fa-envelope"></i>
-                    </div>
-
-                    <div>
-                        <span>Email</span>
-                        <p>yourmail@gmail.com</p>
-                    </div>
-
-                </a>
-            </div>
-
-
-            <!-- Telegram -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <a href="#" class="contact-link">
-
-                    <div class="contact-icon">
-                        <i class="fa-brands fa-telegram"></i>
-                    </div>
-
-                    <div>
-                        <span>Telegram</span>
-                        <p>@yourusername</p>
-                    </div>
-
-                </a>
-            </div>
-
-
-            <!-- Viber -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <a href="#" class="contact-link">
-
-                    <div class="contact-icon">
-                        <i class="fa-brands fa-viber"></i>
-                    </div>
-
-                    <div>
-                        <span>Viber</span>
-                        <p>+95 9 000 000 000</p>
-                    </div>
-
-                </a>
-            </div>
-
-
-            <!-- Phone -->
-            <div class="col-12 col-sm-6 col-lg-3">
-                <a href="tel:+959000000000" class="contact-link">
-
-                    <div class="contact-icon">
-                        <i class="fa-solid fa-phone"></i>
-                    </div>
-
-                    <div>
-                        <span>Phone</span>
-                        <p>+95 9 000 000 000</p>
-                    </div>
-
-                </a>
-            </div>
-
-        </div>
-
-    </div>
-</section>
-<!-- ================= END CONTACT ================= -->
-
-<!-- ================= START FOOTER ================= -->
-<footer class="footer">
-    <div class="container text-center">
-
-        <p>
-            © 2026 Zin Wai Thin. All Rights Reserved.
-        </p>
-
-    </div>
-</footer>
-<!-- ================= END FOOTER ================= -->
-
-
-    <!-- Bootstrap -->
-    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JS -->
-    <script src="script.js"></script>
-
-</body>
-
+    </body>
 </html>
